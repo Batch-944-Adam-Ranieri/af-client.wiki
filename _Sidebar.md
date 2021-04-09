@@ -2,13 +2,23 @@
 
 * Admin Tutorials
 
-* All About Adam's Best Batch (About the team)
-  * Member Name
-  * Member contributions to project 
-  * Link to member's GitHub profile?
+* Known Bugs/ Issues
 
 * Someday Ideas
 
-* Known Bugs/ Issues
-
 * Resources
+  * Angular
+    * Material.io
+    * Flex-Layout
+  * Bootstrap
+  * GitHub Docs
+  * GitHub Actions
+  * Spring
+  * Kubernetes
+  * Docker
+
+* All About Adam's Best Batch (About the team)
+  * Member Name (Link to member's GitHub profile?)
+    * Member contributions to project?
+
+
