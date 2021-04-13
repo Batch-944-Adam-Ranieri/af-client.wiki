@@ -1,13 +1,15 @@
-## Trainer Tutorials
 
-## Admin Tutorials
 
-## Known Bugs/ Issues
+Trainer Tutorials
 
-## Someday Ideas
+Admin Tutorials
+
+Known Bugs/ Issues
+
+Someday Ideas
 
 <details>
-  <summary><h2>Resources</h2></summary>
+  <summary>Resources</summary>
   
   ## Resources
   * Angular
@@ -21,9 +23,10 @@
   * Docker  
 </details>
 
+<details>
+  <summary>About Us</summary>
 
-## All About Adam's Best Batch (About the team)
-### Member Name (Link to member's GitHub profile?)
-#### Member contributions to project?
-
-
+  ## All About Adam's Best Batch (About the team)
+  * Member Name (Link to member's GitHub profile?)
+    * Member contributions to project?
+</details>
