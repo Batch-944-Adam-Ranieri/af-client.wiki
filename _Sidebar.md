@@ -7,7 +7,7 @@
 ## Someday Ideas
 
 <details>
-  <summary>Resources _(click to expand)_ </summary>
+  <summary><h2>Resources</h2></summary>
   
   ## Resources
   * Angular
