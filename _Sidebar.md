@@ -1,3 +1,14 @@
+<details>
+  <summary>Tutorials</summary>
+
+  ## Trainer Tutorials
+  * Registration
+  * Signin
+  * Dashboard Actions
+    * Change Password
+    * 
+
+</details>
 
 
 Trainer Tutorials
